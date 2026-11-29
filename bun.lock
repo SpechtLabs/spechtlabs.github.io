@@ -25,7 +25,7 @@
   "overrides": {
     "@mdit/plugin-attrs": "1.5.1",
     "@mdit/plugin-footnote": "1.3.0",
-    "@mdit/plugin-mathjax-slim": "1.2.3",
+    "@mdit/plugin-mathjax-slim": "2.1.1",
     "@mdit/plugin-sub": "1.2.1",
     "@mdit/plugin-sup": "1.2.1",
     "@mdit/plugin-tasklist": "1.3.1",
@@ -142,7 +142,7 @@
 
     "@mdit/plugin-mark": ["@mdit/plugin-mark@2.2.0", "", { "dependencies": { "@mdit/helper": "^1.2.1", "@mdit/plugin-inline-rule": "2.2.5" }, "peerDependencies": { "markdown-it": "^15.0.3" }, "optionalPeers": ["markdown-it"] }, "sha512-c9W5B7I1B+2GbZ54D0s92Zd+WpLA3j1o9J2cmQgFXit56zlCtafsoBiX+vouF+UgBMP2xI7g7uh9KwK3HT5hOg=="],
 
-    "@mdit/plugin-mathjax-slim": ["@mdit/plugin-mathjax-slim@1.2.3", "", { "dependencies": { "@mdit/plugin-tex": "1.1.3" }, "peerDependencies": { "@mathjax/mathjax-newcm-font": "^4.1.3", "@mathjax/src": "^4.1.3", "markdown-it": "^15.0.3" }, "optionalPeers": ["@mathjax/mathjax-newcm-font", "@mathjax/src", "markdown-it"] }, "sha512-0gESZ6/AZLjgOjO2NnzYxGupCz4ItqOOvJOD0JJ9Lmrk2s7pgte6Oo63gdr4J6khi2TYSrnTS6W1pPQgXkkieg=="],
+    "@mdit/plugin-mathjax-slim": ["@mdit/plugin-mathjax-slim@2.1.1", "", { "dependencies": { "@mdit/plugin-tex": "1.3.0", "synckit": "^0.12.3" }, "peerDependencies": { "@mathjax/mathjax-newcm-font": "^4.1.3", "@mathjax/src": "^4.1.3", "markdown-it": "^15.0.3" }, "optionalPeers": ["@mathjax/mathjax-newcm-font", "@mathjax/src", "markdown-it"] }, "sha512-1QpK8t3rhtqpwhVQLeFAQdW9hUPzlYJSn8H+GzN7MtWxM8UTGzdhHQseWL5Bpb74YhNZKJgkRdQVo+oXlkwK8w=="],
 
     "@mdit/plugin-plantuml": ["@mdit/plugin-plantuml@2.1.0", "", { "dependencies": { "@mdit/helper": "^1.2.1", "@mdit/plugin-uml": "2.1.0" }, "peerDependencies": { "markdown-it": "^15.0.3" }, "optionalPeers": ["markdown-it"] }, "sha512-SEbEiwKt6PHZBw2VpIOf3IYjjoGWfJWvCecjDY6fjBYBaJpjyZF5UD5vxWisZQf/NEqytmx7bQKl2jWbKoHtrA=="],
 
@@ -1261,8 +1261,6 @@
     "zwitch": ["zwitch@2.0.4", "", {}, "sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A=="],
 
     "@babel/parser/@babel/types": ["@babel/types@7.29.15", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.15", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ=="],
-
-    "@mdit/plugin-mathjax-slim/@mdit/plugin-tex": ["@mdit/plugin-tex@1.1.3", "", { "dependencies": { "@mdit/helper": "^1.1.3" }, "peerDependencies": { "markdown-it": "^15.0.3" }, "optionalPeers": ["markdown-it"] }, "sha512-AidFpoF+hs4ghyoBIhQ7LDJeNYQUgLBga9wmxB+SwbA1F3zeI7S+mfHdv591iLwBdDIn3aLIAN6PjuOgEPYzYg=="],
 
     "@vue-macros/common/local-pkg": ["local-pkg@1.2.1", "", { "dependencies": { "mlly": "^1.7.4", "pkg-types": "^2.3.0", "quansync": "^0.2.11" } }, "sha512-++gUqRDEvcnN6Zhqrr+y/CkVEHhlrR96vZn3nZZPYzMcBUyBtTKzB9NadClFIsIVSsu+3i9tfk/erqy9kAmt7Q=="],
 
