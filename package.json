@@ -18,7 +18,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@vuepress/bundler-vite": "2.0.0-rc.33",
     "http-server": "^14.1.1",
     "sass-embedded": "^1.109.0",
