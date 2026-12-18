@@ -125,7 +125,7 @@ jobs:
           path: ./dist
 
       - name: Upload to GitHub Pages
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ./dist
 
@@ -151,7 +151,7 @@ jobs:
           path: ./dist
 
       - name: Upload to Static Pages
-        uses: SpechtLabs/StaticPages-Upload@b333de2b7d396ca749e4cb4a667140b9567eff3a # main
+        uses: SpechtLabs/StaticPages-Upload@f23a354f42f879ffd5a7a39891e8ac7a09baeaf9 # main
         with:
           endpoint: https://pages.specht-labs.de
           site-dir: dist/
