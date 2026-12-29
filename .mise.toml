@@ -53,6 +53,10 @@ description = "Build the production website into docs/.vuepress/dist (the websit
 depends = ["install"]
 run = "bun run build"
 
+[tasks.page-check]
+description = "Open every built page in Chrome and fail on script errors (CHROME= sets the path)"
+run = "bun check-pages.ts docs/.vuepress/dist"
+
 [tasks.preview]
 description = "Build and serve the production website locally"
 depends = ["build"]
