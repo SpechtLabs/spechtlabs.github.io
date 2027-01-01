@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.2",
-    "lru-cache": "^11.6.8",
+    "lru-cache": "^11.6.9",
     "markdown-it-emoji": "^3.1.1",
     "mermaid": "^12.4.1"
   },
